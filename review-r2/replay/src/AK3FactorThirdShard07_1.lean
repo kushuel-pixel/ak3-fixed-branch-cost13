@@ -1,0 +1,8 @@
+import AK3FactorThirdBatch
+import AK3FactorDfaCandidateShard07
+namespace AK3.FactorLower.Shortlist
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+theorem cutCert07_1 : checkSlice cand07 cutMask07 20 20 = true := by decide +kernel
+#print axioms cutCert07_1
+end AK3.FactorLower.Shortlist

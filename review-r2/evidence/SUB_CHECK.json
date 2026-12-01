@@ -1,0 +1,14 @@
+{
+  "checked_packs": 242,
+  "checked_shards": 972,
+  "total_shards": 972,
+  "checked_groups": 36,
+  "cover_checked": true,
+  "status": {
+    "utc": "2026-12-01T02:19:42.894039Z",
+    "name": "AK3Cap13PackDone",
+    "state": "passed"
+  },
+  "lock_held": false,
+  "final_axiom_audit": "'AK3.Cost13.Batch.original_requires_cost13_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

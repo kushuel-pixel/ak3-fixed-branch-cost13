@@ -1,0 +1,34 @@
+--- HOME incremental replay: low-first ---
+'AK3.FactorBridge.checked_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.verified_lows_imply_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.coeffPair_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.first_pairs_mod_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.second_pairs_mod_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.all_checked_lows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.original_forces_all_low_registers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.first_original_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.first_actual_phase_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.trace_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.walk_closed_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.check_first_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.original_passes_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS_ALL_LOW_REGISTERS_AND_EXACT_FIRST_TEST
+peak_kB=3827260 elapsed=100.60
+--- HOME incremental replay: budget-eleven ---
+'AK3.FactorBridge.checked_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.all_checked_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.all_cycle_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.original_returns_in_all_plans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.original_returns_in_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.short_solution_not_raw_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.all_packed_records' depends on axioms: [propext]
+'AK3.FactorBridge.packed_act_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.packed_record_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.phase_link_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.packed_list_records' depends on axioms: [propext, Quot.sound]
+'AK3.FactorBridge.original_passes_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.original_requires_reduced_cost_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.original_raw_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.FactorBridge.no_original_solution_budget_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS_ORIGINAL_FREE_EQUATION_BUDGET_ELEVEN
+peak_kB=3821992 elapsed=112.57

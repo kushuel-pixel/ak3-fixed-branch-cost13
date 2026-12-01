@@ -1,0 +1,2267 @@
+START AK3Cap13Pack002
+'AK3.Cost13.Batch.close11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close14' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack002 108.6898228s
+START AK3Cap13Pack003
+'AK3.Cost13.Batch.close15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close18' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack003 92.240254s
+START AK3Cap13Pack004
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack004.lean:51:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack004.lean:51:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close22' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack004 103.1775074s
+START AK3Cap13Pack005
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack005.lean:32:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack005.lean:32:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack005.lean:112:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack005.lean:112:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close23' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack005.lean:190:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack005.lean:190:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close26' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack005 110.2304405s
+START AK3Cap13Pack006
+'AK3.Cost13.Batch.close27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close30' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack006 101.5287613s
+START AK3Cap13Pack007
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack007.lean:52:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack007.lean:52:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack007 105.1691171s
+START AK3Cap13Pack008
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack008.lean:97:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack008.lean:97:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close38' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack008 107.6355884s
+START AK3Cap13Pack009
+'AK3.Cost13.Batch.close39' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close40' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close42' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack009 104.2473511s
+START AK3Cap13Pack010
+'AK3.Cost13.Batch.close43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close46' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack010 103.5286176s
+START AK3Cap13Pack011
+'AK3.Cost13.Batch.close47' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close50' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack011 101.3589259s
+START AK3Cap13Pack012
+'AK3.Cost13.Batch.close51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close54' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack012 91.1865989s
+START AK3Cap13Pack013
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack013.lean:89:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack013.lean:89:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close56' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close58' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack013 98.2835499s
+START AK3Cap13Pack014
+'AK3.Cost13.Batch.close59' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close61' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close62' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack014 99.2674871s
+START AK3Cap13Pack015
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack015.lean:29:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack015.lean:29:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close63' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack015.lean:177:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack015.lean:177:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close66' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack015 91.9665539s
+START AK3Cap13Pack016
+'AK3.Cost13.Batch.close67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close69' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close70' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack016 111.2958266s
+START AK3Cap13Pack017
+'AK3.Cost13.Batch.close71' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close74' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack017 108.0716254s
+START AK3Cap13Pack018
+'AK3.Cost13.Batch.close75' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack018.lean:279:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack018.lean:279:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close76' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close77' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close78' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack018 98.0572389s
+START AK3Cap13Pack019
+'AK3.Cost13.Batch.close79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close80' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack019.lean:206:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack019.lean:206:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close81' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack019.lean:280:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack019.lean:280:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close82' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack019 83.6791546s
+START AK3Cap13Pack020
+'AK3.Cost13.Batch.close83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close86' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack020 97.231036s
+START AK3Cap13Pack021
+'AK3.Cost13.Batch.close87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close88' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close90' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack021 101.442772s
+START AK3Cap13Pack022
+'AK3.Cost13.Batch.close91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close92' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close93' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close94' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack022 96.4516859s
+START AK3Cap13Pack023
+'AK3.Cost13.Batch.close95' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack023.lean:205:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack023.lean:205:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close98' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack023 105.026074s
+START AK3Cap13Pack024
+'AK3.Cost13.Batch.close99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close102' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack024 111.2529434s
+START AK3Cap13Pack025
+'AK3.Cost13.Batch.close103' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close105' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close106' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack025 104.7534528s
+START AK3Cap13Pack026
+'AK3.Cost13.Batch.close107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close110' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack026 90.8398305s
+START AK3Cap13Pack027
+'AK3.Cost13.Batch.close111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close113' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack027.lean:421:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack027.lean:421:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close114' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack027 119.0937334s
+START AK3Cap13Pack028
+'AK3.Cost13.Batch.close115' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close118' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack028 105.9425398s
+START AK3Cap13Pack029
+'AK3.Cost13.Batch.close119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close120' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close122' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack029 107.1252615s
+START AK3Cap13Pack030
+'AK3.Cost13.Batch.close123' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close126' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack030 95.7042724s
+START AK3Cap13Pack031
+'AK3.Cost13.Batch.close127' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close129' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close130' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack031 101.3901345s
+START AK3Cap13Pack032
+'AK3.Cost13.Batch.close131' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close132' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close134' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack032 97.2499865s
+START AK3Cap13Pack033
+'AK3.Cost13.Batch.close135' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close136' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close137' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close138' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack033 93.055401s
+START AK3Cap13Pack034
+'AK3.Cost13.Batch.close139' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close140' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close141' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close142' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack034 112.7201297s
+START AK3Cap13Pack035
+'AK3.Cost13.Batch.close143' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close145' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close146' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack035 104.3042565s
+START AK3Cap13Pack036
+'AK3.Cost13.Batch.close147' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close150' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack036 95.4357506s
+START AK3Cap13Pack037
+'AK3.Cost13.Batch.close151' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close153' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close154' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack037 108.0258514s
+START AK3Cap13Pack038
+'AK3.Cost13.Batch.close155' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close156' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close157' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close158' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack038 109.2109321s
+START AK3Cap13Pack039
+'AK3.Cost13.Batch.close159' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close160' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close161' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close162' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack039 92.0781192s
+START AK3Cap13Pack040
+'AK3.Cost13.Batch.close163' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close165' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close166' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack040 116.3908492s
+START AK3Cap13Pack041
+'AK3.Cost13.Batch.close167' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close168' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close169' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close170' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack041 111.6132928s
+START AK3Cap13Pack042
+'AK3.Cost13.Batch.close171' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close172' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close173' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close174' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack042 102.7533726s
+START AK3Cap13Pack043
+'AK3.Cost13.Batch.close175' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close176' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close177' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close178' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack043 98.1795496s
+START AK3Cap13Pack044
+'AK3.Cost13.Batch.close179' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close181' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close182' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack044 113.2546948s
+START AK3Cap13Pack045
+'AK3.Cost13.Batch.close183' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close184' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close185' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close186' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack045 105.8515672s
+START AK3Cap13Pack046
+'AK3.Cost13.Batch.close187' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close188' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close189' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close190' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack046 98.2008646s
+START AK3Cap13Pack047
+'AK3.Cost13.Batch.close191' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close193' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close194' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack047 91.6153558s
+START AK3Cap13Pack048
+'AK3.Cost13.Batch.close195' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack048.lean:144:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack048.lean:144:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close196' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close197' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close198' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack048 103.7660881s
+START AK3Cap13Pack049
+'AK3.Cost13.Batch.close199' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack049.lean:122:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack049.lean:122:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close202' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack049 94.917668s
+START AK3Cap13Pack050
+'AK3.Cost13.Batch.close203' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close204' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close205' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack050.lean:308:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack050.lean:308:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close206' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack050 102.8250351s
+START AK3Cap13Pack051
+'AK3.Cost13.Batch.close207' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack051.lean:100:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack051.lean:100:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close208' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close209' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close210' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack051 89.0956478s
+START AK3Cap13Pack052
+'AK3.Cost13.Batch.close211' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close212' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close213' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close214' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack052 104.437718s
+START AK3Cap13Pack053
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack053.lean:143:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack053.lean:143:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close215' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close217' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close218' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack053 100.5535618s
+START AK3Cap13Pack054
+'AK3.Cost13.Batch.close219' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close220' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close221' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close222' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack054 111.9011087s
+START AK3Cap13Pack055
+'AK3.Cost13.Batch.close223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close224' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close225' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close226' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack055 98.7922424s
+START AK3Cap13Pack056
+'AK3.Cost13.Batch.close227' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close228' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close229' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close230' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack056 104.4413721s
+START AK3Cap13Pack057
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack057.lean:23:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack057.lean:23:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close231' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close232' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack057.lean:339:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack057.lean:339:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close233' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close234' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack057 109.3126005s
+START AK3Cap13Pack058
+'AK3.Cost13.Batch.close235' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close236' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close237' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close238' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack058 103.0967429s
+START AK3Cap13Pack059
+'AK3.Cost13.Batch.close239' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close240' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close241' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close242' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack059 110.3604876s
+START AK3Cap13Pack060
+'AK3.Cost13.Batch.close243' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close244' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close246' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack060 80.3763688s
+START AK3Cap13Pack061
+'AK3.Cost13.Batch.close247' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close249' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close250' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack061 101.2531342s
+START AK3Cap13Pack062
+'AK3.Cost13.Batch.close251' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close252' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close253' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close254' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack062 96.1144539s
+START AK3Cap13Pack063
+'AK3.Cost13.Batch.close255' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close257' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close258' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack063 107.1157917s
+START AK3Cap13Pack064
+'AK3.Cost13.Batch.close259' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close260' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close262' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack064 90.5039017s
+START AK3Cap13Pack065
+'AK3.Cost13.Batch.close263' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close264' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close265' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close266' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack065 110.4514044s
+START AK3Cap13Pack066
+'AK3.Cost13.Batch.close267' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close268' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close269' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close270' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack066 101.3345983s
+START AK3Cap13Pack067
+'AK3.Cost13.Batch.close271' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close272' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close273' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close274' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack067 111.8015986s
+START AK3Cap13Pack068
+'AK3.Cost13.Batch.close275' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close276' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close277' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close278' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack068 102.631095s
+START AK3Cap13Pack069
+'AK3.Cost13.Batch.close279' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close280' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close281' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close282' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack069 97.9845482s
+START AK3Cap13Pack070
+'AK3.Cost13.Batch.close283' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close284' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close285' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close286' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack070 88.9363327s
+START AK3Cap13Pack071
+'AK3.Cost13.Batch.close287' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close289' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close290' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack071 98.58472s
+START AK3Cap13Pack072
+'AK3.Cost13.Batch.close291' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close292' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close293' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close294' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack072 86.2979837s
+START AK3Cap13Pack073
+'AK3.Cost13.Batch.close295' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close296' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close297' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close298' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack073 94.9414502s
+START AK3Cap13Pack074
+'AK3.Cost13.Batch.close299' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close300' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close302' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack074 96.2095309s
+START AK3Cap13Pack075
+'AK3.Cost13.Batch.close303' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close304' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack075.lean:212:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack075.lean:221:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack075.lean:212:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack075.lean:221:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close305' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close306' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack075 90.7352266s
+START AK3Cap13Pack076
+'AK3.Cost13.Batch.close307' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close308' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack076.lean:246:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack076.lean:246:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close309' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close310' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack076 99.5393482s
+START AK3Cap13Pack077
+'AK3.Cost13.Batch.close311' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close312' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack077.lean:287:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack077.lean:294:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack077.lean:287:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack077.lean:294:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close313' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close314' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack077 90.9542774s
+START AK3Cap13Pack078
+'AK3.Cost13.Batch.close315' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close316' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close317' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close318' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack078 93.5983871s
+START AK3Cap13Pack079
+'AK3.Cost13.Batch.close319' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close320' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close322' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack079 81.5431835s
+START AK3Cap13Pack080
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack080.lean:58:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack080.lean:58:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close323' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close324' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close325' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close326' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack080 100.7964192s
+START AK3Cap13Pack081
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack081.lean:81:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack081.lean:81:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close327' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close328' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close329' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close330' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack081 88.7391103s
+START AK3Cap13Pack082
+'AK3.Cost13.Batch.close331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close332' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close333' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close334' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack082 104.6336144s
+START AK3Cap13Pack083
+'AK3.Cost13.Batch.close335' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack083.lean:144:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack083.lean:144:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close336' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close337' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close338' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack083 103.5417947s
+START AK3Cap13Pack084
+'AK3.Cost13.Batch.close339' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close340' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close341' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close342' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack084 99.816741s
+START AK3Cap13Pack085
+'AK3.Cost13.Batch.close343' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close344' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close345' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close346' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack085 107.9748256s
+START AK3Cap13Pack086
+'AK3.Cost13.Batch.close347' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close348' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack086.lean:325:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack086.lean:325:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close349' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close350' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack086 108.1814615s
+START AK3Cap13Pack087
+'AK3.Cost13.Batch.close351' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close352' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close353' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close354' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack087 99.6520128s
+START AK3Cap13Pack088
+'AK3.Cost13.Batch.close355' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close357' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close358' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack088 94.7402425s
+START AK3Cap13Pack089
+'AK3.Cost13.Batch.close359' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close360' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close361' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close362' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack089 102.5147222s
+START AK3Cap13Pack090
+'AK3.Cost13.Batch.close363' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close364' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close365' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close366' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack090 107.1726565s
+START AK3Cap13Pack091
+'AK3.Cost13.Batch.close367' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close368' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close369' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close370' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack091 101.8281913s
+START AK3Cap13Pack092
+'AK3.Cost13.Batch.close371' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close373' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close374' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack092 104.1386589s
+START AK3Cap13Pack093
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack093.lean:97:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack093.lean:97:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close375' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close376' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close377' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close378' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack093 98.7430685s
+START AK3Cap13Pack094
+'AK3.Cost13.Batch.close379' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close380' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close381' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close382' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack094 93.6145371s
+START AK3Cap13Pack095
+'AK3.Cost13.Batch.close383' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close384' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack095.lean:204:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack095.lean:204:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close385' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack095.lean:349:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack095.lean:349:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close386' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack095 103.6119353s
+START AK3Cap13Pack096
+'AK3.Cost13.Batch.close387' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close388' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close389' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close390' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack096 96.789667s
+START AK3Cap13Pack097
+'AK3.Cost13.Batch.close391' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close392' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close393' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close394' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack097 96.4364042s
+START AK3Cap13Pack098
+'AK3.Cost13.Batch.close395' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close396' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close397' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close398' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack098 115.1250057s
+START AK3Cap13Pack099
+'AK3.Cost13.Batch.close399' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close400' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack099.lean:258:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack099.lean:258:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close402' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack099 85.2477704s
+START AK3Cap13Pack100
+'AK3.Cost13.Batch.close403' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close404' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close405' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close406' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack100 96.9603729s
+START AK3Cap13Pack101
+'AK3.Cost13.Batch.close407' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close408' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close409' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close410' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack101 110.9275135s
+START AK3Cap13Pack102
+'AK3.Cost13.Batch.close411' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack102.lean:130:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack102.lean:130:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close412' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close413' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close414' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack102 91.0248522s
+START AK3Cap13Pack103
+'AK3.Cost13.Batch.close415' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close416' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close417' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close418' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack103 86.4096607s
+START AK3Cap13Pack104
+'AK3.Cost13.Batch.close419' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close420' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack104.lean:285:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack104.lean:285:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close421' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack104.lean:438:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack104.lean:438:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close422' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack104 106.086464s
+START AK3Cap13Pack105
+'AK3.Cost13.Batch.close423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close424' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close425' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close426' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack105 108.0806403s
+START AK3Cap13Pack106
+'AK3.Cost13.Batch.close427' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close428' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack106.lean:272:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack106.lean:272:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close429' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close430' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack106 102.9291348s
+START AK3Cap13Pack107
+'AK3.Cost13.Batch.close431' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close433' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close434' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack107 109.5289224s
+START AK3Cap13Pack108
+'AK3.Cost13.Batch.close435' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close436' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close437' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close438' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack108 98.4733148s
+START AK3Cap13Pack109
+'AK3.Cost13.Batch.close439' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close440' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close441' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close442' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack109 90.0250028s
+START AK3Cap13Pack110
+'AK3.Cost13.Batch.close443' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close444' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close445' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close446' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack110 91.0558101s
+START AK3Cap13Pack111
+'AK3.Cost13.Batch.close447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close448' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close449' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close450' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack111 110.8942086s
+START AK3Cap13Pack112
+'AK3.Cost13.Batch.close451' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close452' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack112.lean:230:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack112.lean:230:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close453' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close454' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack112 106.6210811s
+START AK3Cap13Pack113
+'AK3.Cost13.Batch.close455' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close456' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close457' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close458' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack113 105.5718232s
+START AK3Cap13Pack114
+'AK3.Cost13.Batch.close459' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close461' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close462' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack114 110.5801526s
+START AK3Cap13Pack115
+'AK3.Cost13.Batch.close463' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close464' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close465' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close466' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack115 99.9430761s
+START AK3Cap13Pack116
+'AK3.Cost13.Batch.close467' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close468' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close469' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close470' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack116 110.9803692s
+START AK3Cap13Pack117
+'AK3.Cost13.Batch.close471' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close472' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close473' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close474' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack117 108.3960623s
+START AK3Cap13Pack118
+'AK3.Cost13.Batch.close475' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close476' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close477' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close478' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack118 104.5495301s
+START AK3Cap13Pack119
+'AK3.Cost13.Batch.close479' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close480' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close481' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close482' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack119 96.4661988s
+START AK3Cap13Pack120
+'AK3.Cost13.Batch.close483' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close484' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close485' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack120.lean:307:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack120.lean:307:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close486' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack120 93.6986624s
+START AK3Cap13Pack121
+'AK3.Cost13.Batch.close487' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close488' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close489' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close490' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack121 96.9304939s
+START AK3Cap13Pack122
+'AK3.Cost13.Batch.close491' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close492' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close493' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close494' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack122 107.4762641s
+START AK3Cap13Pack123
+'AK3.Cost13.Batch.close495' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close496' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close497' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close498' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack123 92.7275626s
+START AK3Cap13Pack124
+'AK3.Cost13.Batch.close499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close502' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack124 110.3308296s
+START AK3Cap13Pack125
+'AK3.Cost13.Batch.close503' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close504' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close505' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close506' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack125 97.377148s
+START AK3Cap13Pack126
+'AK3.Cost13.Batch.close507' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack126.lean:212:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack126.lean:212:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close508' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close510' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack126 107.194004s
+START AK3Cap13Pack127
+'AK3.Cost13.Batch.close511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close513' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close514' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack127 104.9169257s
+START AK3Cap13Pack128
+'AK3.Cost13.Batch.close515' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close517' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close518' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack128 97.390195s
+START AK3Cap13Pack129
+'AK3.Cost13.Batch.close519' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close520' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close521' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close522' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack129 95.4565266s
+START AK3Cap13Pack130
+'AK3.Cost13.Batch.close523' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close524' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close525' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close526' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack130 100.8422337s
+START AK3Cap13Pack131
+'AK3.Cost13.Batch.close527' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close528' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close529' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close530' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack131 112.6150913s
+START AK3Cap13Pack132
+'AK3.Cost13.Batch.close531' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack132.lean:169:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack132.lean:169:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close532' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close533' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close534' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack132 108.1675468s
+START AK3Cap13Pack133
+'AK3.Cost13.Batch.close535' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close536' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close537' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close538' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack133 100.1165199s
+START AK3Cap13Pack134
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack134.lean:43:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack134.lean:43:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close539' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close540' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close541' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close542' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack134 102.0457323s
+START AK3Cap13Pack135
+'AK3.Cost13.Batch.close543' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close544' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close545' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close546' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack135 101.7381206s
+START AK3Cap13Pack136
+'AK3.Cost13.Batch.close547' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close548' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close549' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close550' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack136 105.3877078s
+START AK3Cap13Pack137
+'AK3.Cost13.Batch.close551' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close552' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close553' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close554' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack137 94.4148878s
+START AK3Cap13Pack138
+'AK3.Cost13.Batch.close555' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close556' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close557' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close558' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack138 116.4635191s
+START AK3Cap13Pack139
+'AK3.Cost13.Batch.close559' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close560' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close561' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack139.lean:382:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack139.lean:382:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close562' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack139 97.9825427s
+START AK3Cap13Pack140
+'AK3.Cost13.Batch.close563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close564' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close565' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close566' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack140 106.347313s
+START AK3Cap13Pack141
+'AK3.Cost13.Batch.close567' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close568' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close569' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack141.lean:324:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack141.lean:324:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close570' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack141 103.9712361s
+START AK3Cap13Pack142
+'AK3.Cost13.Batch.close571' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close572' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close573' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close574' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack142 94.4532296s
+START AK3Cap13Pack143
+'AK3.Cost13.Batch.close575' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close576' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close577' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close578' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack143 106.7283312s
+START AK3Cap13Pack144
+'AK3.Cost13.Batch.close579' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close580' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close581' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close582' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack144 96.2473375s
+START AK3Cap13Pack145
+'AK3.Cost13.Batch.close583' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close584' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close585' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close586' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack145 100.5238243s
+START AK3Cap13Pack146
+'AK3.Cost13.Batch.close587' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close588' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close589' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close590' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack146 96.812853s
+START AK3Cap13Pack147
+'AK3.Cost13.Batch.close591' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close592' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close593' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close594' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack147 100.5203945s
+START AK3Cap13Pack148
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack148.lean:49:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack148.lean:49:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close598' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack148 98.560568s
+START AK3Cap13Pack149
+'AK3.Cost13.Batch.close599' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close602' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack149 106.5696178s
+START AK3Cap13Pack150
+'AK3.Cost13.Batch.close603' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack150.lean:225:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack150.lean:225:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close605' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close606' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack150 96.2081294s
+START AK3Cap13Pack151
+'AK3.Cost13.Batch.close607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close609' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close610' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack151 95.8843557s
+START AK3Cap13Pack152
+'AK3.Cost13.Batch.close611' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close612' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close613' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close614' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack152 100.3515754s
+START AK3Cap13Pack153
+'AK3.Cost13.Batch.close615' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close616' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack153.lean:265:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack153.lean:265:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close618' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack153 112.0235446s
+START AK3Cap13Pack154
+'AK3.Cost13.Batch.close619' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close620' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close621' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close622' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack154 108.9622471s
+START AK3Cap13Pack155
+'AK3.Cost13.Batch.close623' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close624' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack155.lean:285:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack155.lean:285:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close625' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close626' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack155 97.105275s
+START AK3Cap13Pack156
+'AK3.Cost13.Batch.close627' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close628' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close629' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close630' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack156 82.4537491s
+START AK3Cap13Pack157
+'AK3.Cost13.Batch.close631' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close632' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close633' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close634' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack157 94.5883748s
+START AK3Cap13Pack158
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack158.lean:48:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack158.lean:48:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close635' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack158.lean:208:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack158.lean:208:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close636' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close637' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close638' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack158 113.2578043s
+START AK3Cap13Pack159
+'AK3.Cost13.Batch.close639' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close640' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close641' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close642' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack159 107.3135671s
+START AK3Cap13Pack160
+'AK3.Cost13.Batch.close643' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack160.lean:180:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack160.lean:180:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close644' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close645' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close646' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack160 105.8288487s
+START AK3Cap13Pack161
+'AK3.Cost13.Batch.close647' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close648' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close649' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close650' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack161 96.6453973s
+START AK3Cap13Pack162
+'AK3.Cost13.Batch.close651' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close652' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close653' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close654' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack162 108.3430623s
+START AK3Cap13Pack163
+'AK3.Cost13.Batch.close655' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack163.lean:159:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack163.lean:159:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close656' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close657' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close658' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack163 104.3932362s
+START AK3Cap13Pack164
+'AK3.Cost13.Batch.close659' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close660' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close661' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close662' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack164 104.6980864s
+START AK3Cap13Pack165
+'AK3.Cost13.Batch.close663' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close664' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close665' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close666' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack165 90.4078376s
+START AK3Cap13Pack166
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack166.lean:78:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack166.lean:78:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close667' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close668' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close669' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close670' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack166 104.4737916s
+START AK3Cap13Pack167
+'AK3.Cost13.Batch.close671' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close672' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close673' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close674' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack167 82.9367147s
+START AK3Cap13Pack168
+'AK3.Cost13.Batch.close675' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close676' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack168.lean:256:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack168.lean:256:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close677' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close678' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack168 86.0468226s
+START AK3Cap13Pack169
+'AK3.Cost13.Batch.close679' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close680' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close681' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close682' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack169 98.6911693s
+START AK3Cap13Pack170
+'AK3.Cost13.Batch.close683' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close685' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close686' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close687' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack170 108.7013032s
+START AK3Cap13Pack171
+'AK3.Cost13.Batch.close688' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close689' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close690' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close691' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack171 105.6829379s
+START AK3Cap13Pack172
+'AK3.Cost13.Batch.close692' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close693' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close694' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close695' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack172 100.0409036s
+START AK3Cap13Pack173
+'AK3.Cost13.Batch.close696' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close697' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close698' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close699' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack173 101.2586179s
+START AK3Cap13Pack174
+'AK3.Cost13.Batch.close700' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close702' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close703' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack174 82.1427078s
+START AK3Cap13Pack175
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack175.lean:63:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack175.lean:63:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close704' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close705' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close706' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close707' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack175 83.6812183s
+START AK3Cap13Pack176
+'AK3.Cost13.Batch.close708' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close709' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close710' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close711' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack176 83.0750241s
+START AK3Cap13Pack177
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack177.lean:50:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack177.lean:50:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close712' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close713' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close715' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack177 105.0533449s
+START AK3Cap13Pack178
+'AK3.Cost13.Batch.close716' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close717' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close718' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close719' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack178 131.5074087s
+START AK3Cap13Pack179
+'AK3.Cost13.Batch.close720' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close721' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close722' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack179.lean:362:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack179.lean:362:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close723' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack179 103.1003811s
+START AK3Cap13Pack180
+'AK3.Cost13.Batch.close724' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close725' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close726' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close727' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack180 118.6762069s
+START AK3Cap13Pack181
+'AK3.Cost13.Batch.close728' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close729' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close730' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close731' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack181 111.0904031s
+START AK3Cap13Pack182
+'AK3.Cost13.Batch.close732' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close733' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close734' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close735' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack182 107.2105167s
+START AK3Cap13Pack183
+'AK3.Cost13.Batch.close736' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close737' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close738' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close739' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack183 97.7693382s
+START AK3Cap13Pack184
+'AK3.Cost13.Batch.close740' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close741' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close742' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close743' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack184 89.7453291s
+START AK3Cap13Pack185
+'AK3.Cost13.Batch.close744' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close745' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack185.lean:268:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack185.lean:268:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close746' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close747' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack185 113.6986538s
+START AK3Cap13Pack186
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack186.lean:94:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack186.lean:94:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close748' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close749' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close750' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close751' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack186 106.9790871s
+START AK3Cap13Pack187
+'AK3.Cost13.Batch.close752' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close753' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close754' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close755' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack187 107.9193083s
+START AK3Cap13Pack188
+'AK3.Cost13.Batch.close756' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close757' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close758' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close759' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack188 113.530639s
+START AK3Cap13Pack189
+'AK3.Cost13.Batch.close760' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close761' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close762' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close763' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack189 90.5280999s
+START AK3Cap13Pack190
+'AK3.Cost13.Batch.close764' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close765' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close766' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close767' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack190 116.9094606s
+START AK3Cap13Pack191
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack191.lean:38:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack191.lean:38:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close769' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close770' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close771' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack191 99.946046s
+START AK3Cap13Pack192
+'AK3.Cost13.Batch.close772' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close773' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close774' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close775' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack192 108.1108989s
+START AK3Cap13Pack193
+'AK3.Cost13.Batch.close776' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack193.lean:215:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack193.lean:215:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close777' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close778' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close779' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack193 123.5698469s
+START AK3Cap13Pack194
+'AK3.Cost13.Batch.close780' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close781' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close782' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close783' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack194 96.536715s
+START AK3Cap13Pack195
+'AK3.Cost13.Batch.close784' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack195.lean:156:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack195.lean:156:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close785' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close786' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close787' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack195 118.1526469s
+START AK3Cap13Pack196
+'AK3.Cost13.Batch.close788' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack196.lean:214:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack196.lean:214:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close789' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close790' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close791' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack196 124.4653087s
+START AK3Cap13Pack197
+'AK3.Cost13.Batch.close792' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close793' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close794' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close795' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack197 113.9121856s
+START AK3Cap13Pack198
+'AK3.Cost13.Batch.close796' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close797' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close798' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close799' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack198 101.6950762s
+START AK3Cap13Pack199
+'AK3.Cost13.Batch.close800' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close802' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close803' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack199 87.9967859s
+START AK3Cap13Pack200
+'AK3.Cost13.Batch.close804' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close805' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close806' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close807' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack200 90.3250703s
+START AK3Cap13Pack201
+'AK3.Cost13.Batch.close808' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close809' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close810' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close811' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack201 87.2376292s
+START AK3Cap13Pack202
+'AK3.Cost13.Batch.close812' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close813' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close814' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close815' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack202 106.1741245s
+START AK3Cap13Pack203
+'AK3.Cost13.Batch.close816' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close817' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close818' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close819' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack203 92.9212669s
+START AK3Cap13Pack204
+'AK3.Cost13.Batch.close820' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close821' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close822' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close823' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack204 117.3573581s
+START AK3Cap13Pack205
+'AK3.Cost13.Batch.close824' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close825' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close826' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close827' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack205 103.329229s
+START AK3Cap13Pack206
+'AK3.Cost13.Batch.close828' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close829' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close830' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close831' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack206 99.32217s
+START AK3Cap13Pack207
+'AK3.Cost13.Batch.close832' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close833' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close834' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close835' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack207 83.5369721s
+START AK3Cap13Pack208
+'AK3.Cost13.Batch.close836' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close837' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack208.lean:210:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack208.lean:210:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close838' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack208.lean:315:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack208.lean:315:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close839' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack208 107.7031569s
+START AK3Cap13Pack209
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack209.lean:49:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack209.lean:49:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close840' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close841' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close842' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close843' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack209 94.8354391s
+START AK3Cap13Pack210
+'AK3.Cost13.Batch.close844' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close845' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack210.lean:259:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack210.lean:259:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close846' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close847' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack210 109.7149303s
+START AK3Cap13Pack211
+'AK3.Cost13.Batch.close848' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close849' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close850' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close851' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack211 111.2273762s
+START AK3Cap13Pack212
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack212.lean:29:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack212.lean:29:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack212.lean:56:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack212.lean:56:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close852' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close853' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close854' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close855' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack212 106.9582204s
+START AK3Cap13Pack213
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack213.lean:88:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack213.lean:88:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close856' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close857' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close858' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close859' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack213 117.0079053s
+START AK3Cap13Pack214
+'AK3.Cost13.Batch.close860' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close861' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack214.lean:311:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack214.lean:311:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close862' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close863' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack214 107.7717796s
+START AK3Cap13Pack215
+'AK3.Cost13.Batch.close864' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close865' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close866' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close867' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack215 107.6994181s
+START AK3Cap13Pack216
+'AK3.Cost13.Batch.close868' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close869' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close870' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close871' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack216 107.1261393s
+START AK3Cap13Pack217
+'AK3.Cost13.Batch.close872' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close873' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close874' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close875' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack217 114.4053448s
+START AK3Cap13Pack218
+'AK3.Cost13.Batch.close876' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close877' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close878' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close879' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack218 100.9551865s
+START AK3Cap13Pack219
+'AK3.Cost13.Batch.close880' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close881' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close882' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close883' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack219 115.7350985s
+START AK3Cap13Pack220
+'AK3.Cost13.Batch.close884' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close885' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack220.lean:252:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack220.lean:252:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close886' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close887' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack220 110.50979s
+START AK3Cap13Pack221
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack221.lean:66:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack221.lean:66:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close888' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close889' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close890' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close891' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack221 106.5334811s
+START AK3Cap13Pack222
+'AK3.Cost13.Batch.close892' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close893' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close894' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close895' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack222 104.1206131s
+START AK3Cap13Pack223
+'AK3.Cost13.Batch.close896' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close897' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close898' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close899' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack223 109.4953496s
+START AK3Cap13Pack224
+'AK3.Cost13.Batch.close900' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close902' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close903' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack224 112.4385292s
+START AK3Cap13Pack225
+'AK3.Cost13.Batch.close904' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close905' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close906' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close907' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack225 102.7367239s
+START AK3Cap13Pack226
+'AK3.Cost13.Batch.close908' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close909' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close910' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close911' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack226 111.6889711s
+START AK3Cap13Pack227
+'AK3.Cost13.Batch.close912' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close913' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close915' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack227 107.6089042s
+START AK3Cap13Pack228
+'AK3.Cost13.Batch.close916' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close917' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close918' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close919' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack228 92.9114767s
+START AK3Cap13Pack229
+'AK3.Cost13.Batch.close920' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close921' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close922' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close923' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack229 107.9513294s
+START AK3Cap13Pack230
+'AK3.Cost13.Batch.close924' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close926' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close927' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack230 108.2726317s
+START AK3Cap13Pack231
+'AK3.Cost13.Batch.close928' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close929' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close930' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close931' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack231 106.2767315s
+START AK3Cap13Pack232
+'AK3.Cost13.Batch.close932' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close933' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close934' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close935' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack232 107.8016222s
+START AK3Cap13Pack233
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack233.lean:45:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack233.lean:45:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close936' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close937' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close938' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close939' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack233 104.1764071s
+START AK3Cap13Pack234
+'AK3.Cost13.Batch.close940' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close941' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close942' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close943' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack234 109.9467735s
+START AK3Cap13Pack235
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack235.lean:31:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack235.lean:31:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close945' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close946' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close947' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack235 93.3193908s
+START AK3Cap13Pack236
+'AK3.Cost13.Batch.close948' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close949' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close950' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close951' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack236 88.8992205s
+START AK3Cap13Pack237
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack237.lean:83:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack237.lean:83:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close952' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close953' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close954' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close955' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack237 92.7324619s
+START AK3Cap13Pack238
+'AK3.Cost13.Batch.close956' depends on axioms: [propext, Classical.choice, Quot.sound]
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack238.lean:183:12: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<SUB_WORKSPACE>\AK3-length12-insertion-007\AK3Cap13Pack238.lean:183:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AK3.Cost13.Batch.close957' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close958' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close959' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack238 112.2797873s
+START AK3Cap13Pack239
+'AK3.Cost13.Batch.close960' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close961' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close962' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close963' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack239 127.3224356s
+START AK3Cap13Pack240
+'AK3.Cost13.Batch.close964' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close966' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close967' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack240 129.5257769s
+START AK3Cap13Pack241
+'AK3.Cost13.Batch.close968' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close969' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close970' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AK3.Cost13.Batch.close971' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Pack241 117.6587572s
+START AK3Cap13CoverDepth
+'AK3.Cost13.CoverOnly.leaves_depth_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13CoverDepth 29.4926424s
+START AK3Cap13CoverChecked
+'AK3.Cost13.CoverOnly.coverChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13CoverChecked 33.1233755s
+REUSE AK3Cap13Pack000
+REUSE AK3Cap13Pack001
+REUSE AK3Cap13Pack002
+REUSE AK3Cap13Pack003
+REUSE AK3Cap13Pack004
+REUSE AK3Cap13Pack005
+REUSE AK3Cap13Pack006
+REUSE AK3Cap13Pack007
+REUSE AK3Cap13Pack008
+REUSE AK3Cap13Pack009
+REUSE AK3Cap13Pack010
+REUSE AK3Cap13Pack011
+REUSE AK3Cap13Pack012
+REUSE AK3Cap13Pack013
+REUSE AK3Cap13Pack014
+REUSE AK3Cap13Pack015
+REUSE AK3Cap13Pack016
+REUSE AK3Cap13Pack017
+REUSE AK3Cap13Pack018
+REUSE AK3Cap13Pack019
+REUSE AK3Cap13Pack020
+REUSE AK3Cap13Pack021
+REUSE AK3Cap13Pack022
+REUSE AK3Cap13Pack023
+REUSE AK3Cap13Pack024
+REUSE AK3Cap13Pack025
+REUSE AK3Cap13Pack026
+REUSE AK3Cap13Pack027
+REUSE AK3Cap13Pack028
+REUSE AK3Cap13Pack029
+REUSE AK3Cap13Pack030
+REUSE AK3Cap13Pack031
+REUSE AK3Cap13Pack032
+REUSE AK3Cap13Pack033
+REUSE AK3Cap13Pack034
+REUSE AK3Cap13Pack035
+REUSE AK3Cap13Pack036
+REUSE AK3Cap13Pack037
+REUSE AK3Cap13Pack038
+REUSE AK3Cap13Pack039
+REUSE AK3Cap13Pack040
+REUSE AK3Cap13Pack041
+REUSE AK3Cap13Pack042
+REUSE AK3Cap13Pack043
+REUSE AK3Cap13Pack044
+REUSE AK3Cap13Pack045
+REUSE AK3Cap13Pack046
+REUSE AK3Cap13Pack047
+REUSE AK3Cap13Pack048
+REUSE AK3Cap13Pack049
+REUSE AK3Cap13Pack050
+REUSE AK3Cap13Pack051
+REUSE AK3Cap13Pack052
+REUSE AK3Cap13Pack053
+REUSE AK3Cap13Pack054
+REUSE AK3Cap13Pack055
+REUSE AK3Cap13Pack056
+REUSE AK3Cap13Pack057
+REUSE AK3Cap13Pack058
+REUSE AK3Cap13Pack059
+REUSE AK3Cap13Pack060
+REUSE AK3Cap13Pack061
+REUSE AK3Cap13Pack062
+REUSE AK3Cap13Pack063
+REUSE AK3Cap13Pack064
+REUSE AK3Cap13Pack065
+REUSE AK3Cap13Pack066
+REUSE AK3Cap13Pack067
+REUSE AK3Cap13Pack068
+REUSE AK3Cap13Pack069
+REUSE AK3Cap13Pack070
+REUSE AK3Cap13Pack071
+REUSE AK3Cap13Pack072
+REUSE AK3Cap13Pack073
+REUSE AK3Cap13Pack074
+REUSE AK3Cap13Pack075
+REUSE AK3Cap13Pack076
+REUSE AK3Cap13Pack077
+REUSE AK3Cap13Pack078
+REUSE AK3Cap13Pack079
+REUSE AK3Cap13Pack080
+REUSE AK3Cap13Pack081
+REUSE AK3Cap13Pack082
+REUSE AK3Cap13Pack083
+REUSE AK3Cap13Pack084
+REUSE AK3Cap13Pack085
+REUSE AK3Cap13Pack086
+REUSE AK3Cap13Pack087
+REUSE AK3Cap13Pack088
+REUSE AK3Cap13Pack089
+REUSE AK3Cap13Pack090
+REUSE AK3Cap13Pack091
+REUSE AK3Cap13Pack092
+REUSE AK3Cap13Pack093
+REUSE AK3Cap13Pack094
+REUSE AK3Cap13Pack095
+REUSE AK3Cap13Pack096
+REUSE AK3Cap13Pack097
+REUSE AK3Cap13Pack098
+REUSE AK3Cap13Pack099
+REUSE AK3Cap13Pack100
+REUSE AK3Cap13Pack101
+REUSE AK3Cap13Pack102
+REUSE AK3Cap13Pack103
+REUSE AK3Cap13Pack104
+REUSE AK3Cap13Pack105
+REUSE AK3Cap13Pack106
+REUSE AK3Cap13Pack107
+REUSE AK3Cap13Pack108
+REUSE AK3Cap13Pack109
+REUSE AK3Cap13Pack110
+REUSE AK3Cap13Pack111
+REUSE AK3Cap13Pack112
+REUSE AK3Cap13Pack113
+REUSE AK3Cap13Pack114
+REUSE AK3Cap13Pack115
+REUSE AK3Cap13Pack116
+REUSE AK3Cap13Pack117
+REUSE AK3Cap13Pack118
+REUSE AK3Cap13Pack119
+REUSE AK3Cap13Pack120
+REUSE AK3Cap13Pack121
+REUSE AK3Cap13Pack122
+REUSE AK3Cap13Pack123
+REUSE AK3Cap13Pack124
+REUSE AK3Cap13Pack125
+REUSE AK3Cap13Pack126
+REUSE AK3Cap13Pack127
+REUSE AK3Cap13Pack128
+REUSE AK3Cap13Pack129
+REUSE AK3Cap13Pack130
+REUSE AK3Cap13Pack131
+REUSE AK3Cap13Pack132
+REUSE AK3Cap13Pack133
+REUSE AK3Cap13Pack134
+REUSE AK3Cap13Pack135
+REUSE AK3Cap13Pack136
+REUSE AK3Cap13Pack137
+REUSE AK3Cap13Pack138
+REUSE AK3Cap13Pack139
+REUSE AK3Cap13Pack140
+REUSE AK3Cap13Pack141
+REUSE AK3Cap13Pack142
+REUSE AK3Cap13Pack143
+REUSE AK3Cap13Pack144
+REUSE AK3Cap13Pack145
+REUSE AK3Cap13Pack146
+REUSE AK3Cap13Pack147
+REUSE AK3Cap13Pack148
+REUSE AK3Cap13Pack149
+REUSE AK3Cap13Pack150
+REUSE AK3Cap13Pack151
+REUSE AK3Cap13Pack152
+REUSE AK3Cap13Pack153
+REUSE AK3Cap13Pack154
+REUSE AK3Cap13Pack155
+REUSE AK3Cap13Pack156
+REUSE AK3Cap13Pack157
+REUSE AK3Cap13Pack158
+REUSE AK3Cap13Pack159
+REUSE AK3Cap13Pack160
+REUSE AK3Cap13Pack161
+REUSE AK3Cap13Pack162
+REUSE AK3Cap13Pack163
+REUSE AK3Cap13Pack164
+REUSE AK3Cap13Pack165
+REUSE AK3Cap13Pack166
+REUSE AK3Cap13Pack167
+REUSE AK3Cap13Pack168
+REUSE AK3Cap13Pack169
+REUSE AK3Cap13Pack170
+REUSE AK3Cap13Pack171
+REUSE AK3Cap13Pack172
+REUSE AK3Cap13Pack173
+REUSE AK3Cap13Pack174
+REUSE AK3Cap13Pack175
+REUSE AK3Cap13Pack176
+REUSE AK3Cap13Pack177
+REUSE AK3Cap13Pack178
+REUSE AK3Cap13Pack179
+REUSE AK3Cap13Pack180
+REUSE AK3Cap13Pack181
+REUSE AK3Cap13Pack182
+REUSE AK3Cap13Pack183
+REUSE AK3Cap13Pack184
+REUSE AK3Cap13Pack185
+REUSE AK3Cap13Pack186
+REUSE AK3Cap13Pack187
+REUSE AK3Cap13Pack188
+REUSE AK3Cap13Pack189
+REUSE AK3Cap13Pack190
+REUSE AK3Cap13Pack191
+REUSE AK3Cap13Pack192
+REUSE AK3Cap13Pack193
+REUSE AK3Cap13Pack194
+REUSE AK3Cap13Pack195
+REUSE AK3Cap13Pack196
+REUSE AK3Cap13Pack197
+REUSE AK3Cap13Pack198
+REUSE AK3Cap13Pack199
+REUSE AK3Cap13Pack200
+REUSE AK3Cap13Pack201
+REUSE AK3Cap13Pack202
+REUSE AK3Cap13Pack203
+REUSE AK3Cap13Pack204
+REUSE AK3Cap13Pack205
+REUSE AK3Cap13Pack206
+REUSE AK3Cap13Pack207
+REUSE AK3Cap13Pack208
+REUSE AK3Cap13Pack209
+REUSE AK3Cap13Pack210
+REUSE AK3Cap13Pack211
+REUSE AK3Cap13Pack212
+REUSE AK3Cap13Pack213
+REUSE AK3Cap13Pack214
+REUSE AK3Cap13Pack215
+REUSE AK3Cap13Pack216
+REUSE AK3Cap13Pack217
+REUSE AK3Cap13Pack218
+REUSE AK3Cap13Pack219
+REUSE AK3Cap13Pack220
+REUSE AK3Cap13Pack221
+REUSE AK3Cap13Pack222
+REUSE AK3Cap13Pack223
+REUSE AK3Cap13Pack224
+REUSE AK3Cap13Pack225
+REUSE AK3Cap13Pack226
+REUSE AK3Cap13Pack227
+REUSE AK3Cap13Pack228
+REUSE AK3Cap13Pack229
+REUSE AK3Cap13Pack230
+REUSE AK3Cap13Pack231
+REUSE AK3Cap13Pack232
+REUSE AK3Cap13Pack233
+REUSE AK3Cap13Pack234
+REUSE AK3Cap13Pack235
+REUSE AK3Cap13Pack236
+REUSE AK3Cap13Pack237
+REUSE AK3Cap13Pack238
+REUSE AK3Cap13Pack239
+REUSE AK3Cap13Pack240
+REUSE AK3Cap13Pack241
+START AK3Cap13PackGroup00
+'AK3.Cost13.Batch.groupClose0' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup00 33.3400492s
+START AK3Cap13PackGroup01
+'AK3.Cost13.Batch.groupClose1' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup01 33.2313843s
+START AK3Cap13PackGroup02
+'AK3.Cost13.Batch.groupClose2' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup02 53.0253135s
+START AK3Cap13PackGroup03
+'AK3.Cost13.Batch.groupClose3' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup03 117.9016214s
+START AK3Cap13PackGroup04
+'AK3.Cost13.Batch.groupClose4' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup04 33.25172s
+START AK3Cap13PackGroup05
+'AK3.Cost13.Batch.groupClose5' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup05 33.3143537s
+START AK3Cap13PackGroup06
+'AK3.Cost13.Batch.groupClose6' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup06 33.5994911s
+START AK3Cap13PackGroup07
+'AK3.Cost13.Batch.groupClose7' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup07 33.342875s
+START AK3Cap13PackGroup08
+'AK3.Cost13.Batch.groupClose8' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup08 33.3835017s
+START AK3Cap13PackGroup09
+'AK3.Cost13.Batch.groupClose9' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup09 33.3145915s
+START AK3Cap13PackGroup10
+'AK3.Cost13.Batch.groupClose10' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup10 33.3033117s
+START AK3Cap13PackGroup11
+'AK3.Cost13.Batch.groupClose11' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup11 33.2959295s
+START AK3Cap13PackGroup12
+'AK3.Cost13.Batch.groupClose12' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup12 33.3432107s
+START AK3Cap13PackGroup13
+'AK3.Cost13.Batch.groupClose13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup13 33.2957778s
+START AK3Cap13PackGroup14
+'AK3.Cost13.Batch.groupClose14' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup14 33.2316155s
+START AK3Cap13PackGroup15
+'AK3.Cost13.Batch.groupClose15' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup15 33.3601848s
+START AK3Cap13PackGroup16
+'AK3.Cost13.Batch.groupClose16' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup16 33.2594355s
+START AK3Cap13PackGroup17
+'AK3.Cost13.Batch.groupClose17' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup17 34.3436179s
+START AK3Cap13PackGroup18
+'AK3.Cost13.Batch.groupClose18' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup18 139.7521058s
+START AK3Cap13PackGroup19
+'AK3.Cost13.Batch.groupClose19' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup19 33.4157469s
+START AK3Cap13PackGroup20
+'AK3.Cost13.Batch.groupClose20' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup20 33.334074s
+START AK3Cap13PackGroup21
+'AK3.Cost13.Batch.groupClose21' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup21 33.3117606s
+START AK3Cap13PackGroup22
+'AK3.Cost13.Batch.groupClose22' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup22 33.3471211s
+START AK3Cap13PackGroup23
+'AK3.Cost13.Batch.groupClose23' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup23 33.3137399s
+START AK3Cap13PackGroup24
+'AK3.Cost13.Batch.groupClose24' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup24 33.2864563s
+START AK3Cap13PackGroup25
+'AK3.Cost13.Batch.groupClose25' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup25 33.4061354s
+START AK3Cap13PackGroup26
+'AK3.Cost13.Batch.groupClose26' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup26 33.1699334s
+START AK3Cap13PackGroup27
+'AK3.Cost13.Batch.groupClose27' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup27 33.2444602s
+START AK3Cap13PackGroup28
+'AK3.Cost13.Batch.groupClose28' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup28 33.2051222s
+START AK3Cap13PackGroup29
+'AK3.Cost13.Batch.groupClose29' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup29 33.2931938s
+START AK3Cap13PackGroup30
+'AK3.Cost13.Batch.groupClose30' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup30 33.2242889s
+START AK3Cap13PackGroup31
+'AK3.Cost13.Batch.groupClose31' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup31 33.3709564s
+START AK3Cap13PackGroup32
+'AK3.Cost13.Batch.groupClose32' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup32 33.3572035s
+START AK3Cap13PackGroup33
+'AK3.Cost13.Batch.groupClose33' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup33 33.2876846s
+START AK3Cap13PackGroup34
+'AK3.Cost13.Batch.groupClose34' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup34 33.2553976s
+START AK3Cap13PackGroup35
+'AK3.Cost13.Batch.groupClose35' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackGroup35 33.2726807s
+START AK3Cap13PackDone
+'AK3.Cost13.Batch.original_requires_cost13_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13PackDone 34.7797491s

@@ -1,0 +1,2468 @@
+{
+  "packs": [
+    {
+      "name": "AK3Cap13Pack000",
+      "ids": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack001",
+      "ids": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack002",
+      "ids": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack003",
+      "ids": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "words": 40
+    },
+    {
+      "name": "AK3Cap13Pack004",
+      "ids": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack005",
+      "ids": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack006",
+      "ids": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack007",
+      "ids": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack008",
+      "ids": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack009",
+      "ids": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack010",
+      "ids": [
+        43,
+        44,
+        45,
+        46
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack011",
+      "ids": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack012",
+      "ids": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "words": 39
+    },
+    {
+      "name": "AK3Cap13Pack013",
+      "ids": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack014",
+      "ids": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack015",
+      "ids": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack016",
+      "ids": [
+        67,
+        68,
+        69,
+        70
+      ],
+      "words": 58
+    },
+    {
+      "name": "AK3Cap13Pack017",
+      "ids": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack018",
+      "ids": [
+        75,
+        76,
+        77,
+        78
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack019",
+      "ids": [
+        79,
+        80,
+        81,
+        82
+      ],
+      "words": 35
+    },
+    {
+      "name": "AK3Cap13Pack020",
+      "ids": [
+        83,
+        84,
+        85,
+        86
+      ],
+      "words": 44
+    },
+    {
+      "name": "AK3Cap13Pack021",
+      "ids": [
+        87,
+        88,
+        89,
+        90
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack022",
+      "ids": [
+        91,
+        92,
+        93,
+        94
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack023",
+      "ids": [
+        95,
+        96,
+        97,
+        98
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack024",
+      "ids": [
+        99,
+        100,
+        101,
+        102
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack025",
+      "ids": [
+        103,
+        104,
+        105,
+        106
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack026",
+      "ids": [
+        107,
+        108,
+        109,
+        110
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack027",
+      "ids": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "words": 60
+    },
+    {
+      "name": "AK3Cap13Pack028",
+      "ids": [
+        115,
+        116,
+        117,
+        118
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack029",
+      "ids": [
+        119,
+        120,
+        121,
+        122
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack030",
+      "ids": [
+        123,
+        124,
+        125,
+        126
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack031",
+      "ids": [
+        127,
+        128,
+        129,
+        130
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack032",
+      "ids": [
+        131,
+        132,
+        133,
+        134
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack033",
+      "ids": [
+        135,
+        136,
+        137,
+        138
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack034",
+      "ids": [
+        139,
+        140,
+        141,
+        142
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack035",
+      "ids": [
+        143,
+        144,
+        145,
+        146
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack036",
+      "ids": [
+        147,
+        148,
+        149,
+        150
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack037",
+      "ids": [
+        151,
+        152,
+        153,
+        154
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack038",
+      "ids": [
+        155,
+        156,
+        157,
+        158
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack039",
+      "ids": [
+        159,
+        160,
+        161,
+        162
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack040",
+      "ids": [
+        163,
+        164,
+        165,
+        166
+      ],
+      "words": 61
+    },
+    {
+      "name": "AK3Cap13Pack041",
+      "ids": [
+        167,
+        168,
+        169,
+        170
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack042",
+      "ids": [
+        171,
+        172,
+        173,
+        174
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack043",
+      "ids": [
+        175,
+        176,
+        177,
+        178
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack044",
+      "ids": [
+        179,
+        180,
+        181,
+        182
+      ],
+      "words": 58
+    },
+    {
+      "name": "AK3Cap13Pack045",
+      "ids": [
+        183,
+        184,
+        185,
+        186
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack046",
+      "ids": [
+        187,
+        188,
+        189,
+        190
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack047",
+      "ids": [
+        191,
+        192,
+        193,
+        194
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack048",
+      "ids": [
+        195,
+        196,
+        197,
+        198
+      ],
+      "words": 47
+    },
+    {
+      "name": "AK3Cap13Pack049",
+      "ids": [
+        199,
+        200,
+        201,
+        202
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack050",
+      "ids": [
+        203,
+        204,
+        205,
+        206
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack051",
+      "ids": [
+        207,
+        208,
+        209,
+        210
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack052",
+      "ids": [
+        211,
+        212,
+        213,
+        214
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack053",
+      "ids": [
+        215,
+        216,
+        217,
+        218
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack054",
+      "ids": [
+        219,
+        220,
+        221,
+        222
+      ],
+      "words": 58
+    },
+    {
+      "name": "AK3Cap13Pack055",
+      "ids": [
+        223,
+        224,
+        225,
+        226
+      ],
+      "words": 47
+    },
+    {
+      "name": "AK3Cap13Pack056",
+      "ids": [
+        227,
+        228,
+        229,
+        230
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack057",
+      "ids": [
+        231,
+        232,
+        233,
+        234
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack058",
+      "ids": [
+        235,
+        236,
+        237,
+        238
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack059",
+      "ids": [
+        239,
+        240,
+        241,
+        242
+      ],
+      "words": 57
+    },
+    {
+      "name": "AK3Cap13Pack060",
+      "ids": [
+        243,
+        244,
+        245,
+        246
+      ],
+      "words": 34
+    },
+    {
+      "name": "AK3Cap13Pack061",
+      "ids": [
+        247,
+        248,
+        249,
+        250
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack062",
+      "ids": [
+        251,
+        252,
+        253,
+        254
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack063",
+      "ids": [
+        255,
+        256,
+        257,
+        258
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack064",
+      "ids": [
+        259,
+        260,
+        261,
+        262
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack065",
+      "ids": [
+        263,
+        264,
+        265,
+        266
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack066",
+      "ids": [
+        267,
+        268,
+        269,
+        270
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack067",
+      "ids": [
+        271,
+        272,
+        273,
+        274
+      ],
+      "words": 58
+    },
+    {
+      "name": "AK3Cap13Pack068",
+      "ids": [
+        275,
+        276,
+        277,
+        278
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack069",
+      "ids": [
+        279,
+        280,
+        281,
+        282
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack070",
+      "ids": [
+        283,
+        284,
+        285,
+        286
+      ],
+      "words": 39
+    },
+    {
+      "name": "AK3Cap13Pack071",
+      "ids": [
+        287,
+        288,
+        289,
+        290
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack072",
+      "ids": [
+        291,
+        292,
+        293,
+        294
+      ],
+      "words": 37
+    },
+    {
+      "name": "AK3Cap13Pack073",
+      "ids": [
+        295,
+        296,
+        297,
+        298
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack074",
+      "ids": [
+        299,
+        300,
+        301,
+        302
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack075",
+      "ids": [
+        303,
+        304,
+        305,
+        306
+      ],
+      "words": 40
+    },
+    {
+      "name": "AK3Cap13Pack076",
+      "ids": [
+        307,
+        308,
+        309,
+        310
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack077",
+      "ids": [
+        311,
+        312,
+        313,
+        314
+      ],
+      "words": 41
+    },
+    {
+      "name": "AK3Cap13Pack078",
+      "ids": [
+        315,
+        316,
+        317,
+        318
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack079",
+      "ids": [
+        319,
+        320,
+        321,
+        322
+      ],
+      "words": 33
+    },
+    {
+      "name": "AK3Cap13Pack080",
+      "ids": [
+        323,
+        324,
+        325,
+        326
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack081",
+      "ids": [
+        327,
+        328,
+        329,
+        330
+      ],
+      "words": 41
+    },
+    {
+      "name": "AK3Cap13Pack082",
+      "ids": [
+        331,
+        332,
+        333,
+        334
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack083",
+      "ids": [
+        335,
+        336,
+        337,
+        338
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack084",
+      "ids": [
+        339,
+        340,
+        341,
+        342
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack085",
+      "ids": [
+        343,
+        344,
+        345,
+        346
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack086",
+      "ids": [
+        347,
+        348,
+        349,
+        350
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack087",
+      "ids": [
+        351,
+        352,
+        353,
+        354
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack088",
+      "ids": [
+        355,
+        356,
+        357,
+        358
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack089",
+      "ids": [
+        359,
+        360,
+        361,
+        362
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack090",
+      "ids": [
+        363,
+        364,
+        365,
+        366
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack091",
+      "ids": [
+        367,
+        368,
+        369,
+        370
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack092",
+      "ids": [
+        371,
+        372,
+        373,
+        374
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack093",
+      "ids": [
+        375,
+        376,
+        377,
+        378
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack094",
+      "ids": [
+        379,
+        380,
+        381,
+        382
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack095",
+      "ids": [
+        383,
+        384,
+        385,
+        386
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack096",
+      "ids": [
+        387,
+        388,
+        389,
+        390
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack097",
+      "ids": [
+        391,
+        392,
+        393,
+        394
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack098",
+      "ids": [
+        395,
+        396,
+        397,
+        398
+      ],
+      "words": 59
+    },
+    {
+      "name": "AK3Cap13Pack099",
+      "ids": [
+        399,
+        400,
+        401,
+        402
+      ],
+      "words": 37
+    },
+    {
+      "name": "AK3Cap13Pack100",
+      "ids": [
+        403,
+        404,
+        405,
+        406
+      ],
+      "words": 44
+    },
+    {
+      "name": "AK3Cap13Pack101",
+      "ids": [
+        407,
+        408,
+        409,
+        410
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack102",
+      "ids": [
+        411,
+        412,
+        413,
+        414
+      ],
+      "words": 40
+    },
+    {
+      "name": "AK3Cap13Pack103",
+      "ids": [
+        415,
+        416,
+        417,
+        418
+      ],
+      "words": 39
+    },
+    {
+      "name": "AK3Cap13Pack104",
+      "ids": [
+        419,
+        420,
+        421,
+        422
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack105",
+      "ids": [
+        423,
+        424,
+        425,
+        426
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack106",
+      "ids": [
+        427,
+        428,
+        429,
+        430
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack107",
+      "ids": [
+        431,
+        432,
+        433,
+        434
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack108",
+      "ids": [
+        435,
+        436,
+        437,
+        438
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack109",
+      "ids": [
+        439,
+        440,
+        441,
+        442
+      ],
+      "words": 40
+    },
+    {
+      "name": "AK3Cap13Pack110",
+      "ids": [
+        443,
+        444,
+        445,
+        446
+      ],
+      "words": 41
+    },
+    {
+      "name": "AK3Cap13Pack111",
+      "ids": [
+        447,
+        448,
+        449,
+        450
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack112",
+      "ids": [
+        451,
+        452,
+        453,
+        454
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack113",
+      "ids": [
+        455,
+        456,
+        457,
+        458
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack114",
+      "ids": [
+        459,
+        460,
+        461,
+        462
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack115",
+      "ids": [
+        463,
+        464,
+        465,
+        466
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack116",
+      "ids": [
+        467,
+        468,
+        469,
+        470
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack117",
+      "ids": [
+        471,
+        472,
+        473,
+        474
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack118",
+      "ids": [
+        475,
+        476,
+        477,
+        478
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack119",
+      "ids": [
+        479,
+        480,
+        481,
+        482
+      ],
+      "words": 44
+    },
+    {
+      "name": "AK3Cap13Pack120",
+      "ids": [
+        483,
+        484,
+        485,
+        486
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack121",
+      "ids": [
+        487,
+        488,
+        489,
+        490
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack122",
+      "ids": [
+        491,
+        492,
+        493,
+        494
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack123",
+      "ids": [
+        495,
+        496,
+        497,
+        498
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack124",
+      "ids": [
+        499,
+        500,
+        501,
+        502
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack125",
+      "ids": [
+        503,
+        504,
+        505,
+        506
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack126",
+      "ids": [
+        507,
+        508,
+        509,
+        510
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack127",
+      "ids": [
+        511,
+        512,
+        513,
+        514
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack128",
+      "ids": [
+        515,
+        516,
+        517,
+        518
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack129",
+      "ids": [
+        519,
+        520,
+        521,
+        522
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack130",
+      "ids": [
+        523,
+        524,
+        525,
+        526
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack131",
+      "ids": [
+        527,
+        528,
+        529,
+        530
+      ],
+      "words": 57
+    },
+    {
+      "name": "AK3Cap13Pack132",
+      "ids": [
+        531,
+        532,
+        533,
+        534
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack133",
+      "ids": [
+        535,
+        536,
+        537,
+        538
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack134",
+      "ids": [
+        539,
+        540,
+        541,
+        542
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack135",
+      "ids": [
+        543,
+        544,
+        545,
+        546
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack136",
+      "ids": [
+        547,
+        548,
+        549,
+        550
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack137",
+      "ids": [
+        551,
+        552,
+        553,
+        554
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack138",
+      "ids": [
+        555,
+        556,
+        557,
+        558
+      ],
+      "words": 61
+    },
+    {
+      "name": "AK3Cap13Pack139",
+      "ids": [
+        559,
+        560,
+        561,
+        562
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack140",
+      "ids": [
+        563,
+        564,
+        565,
+        566
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack141",
+      "ids": [
+        567,
+        568,
+        569,
+        570
+      ],
+      "words": 47
+    },
+    {
+      "name": "AK3Cap13Pack142",
+      "ids": [
+        571,
+        572,
+        573,
+        574
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack143",
+      "ids": [
+        575,
+        576,
+        577,
+        578
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack144",
+      "ids": [
+        579,
+        580,
+        581,
+        582
+      ],
+      "words": 44
+    },
+    {
+      "name": "AK3Cap13Pack145",
+      "ids": [
+        583,
+        584,
+        585,
+        586
+      ],
+      "words": 47
+    },
+    {
+      "name": "AK3Cap13Pack146",
+      "ids": [
+        587,
+        588,
+        589,
+        590
+      ],
+      "words": 46
+    },
+    {
+      "name": "AK3Cap13Pack147",
+      "ids": [
+        591,
+        592,
+        593,
+        594
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack148",
+      "ids": [
+        595,
+        596,
+        597,
+        598
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack149",
+      "ids": [
+        599,
+        600,
+        601,
+        602
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack150",
+      "ids": [
+        603,
+        604,
+        605,
+        606
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack151",
+      "ids": [
+        607,
+        608,
+        609,
+        610
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack152",
+      "ids": [
+        611,
+        612,
+        613,
+        614
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack153",
+      "ids": [
+        615,
+        616,
+        617,
+        618
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack154",
+      "ids": [
+        619,
+        620,
+        621,
+        622
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack155",
+      "ids": [
+        623,
+        624,
+        625,
+        626
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack156",
+      "ids": [
+        627,
+        628,
+        629,
+        630
+      ],
+      "words": 37
+    },
+    {
+      "name": "AK3Cap13Pack157",
+      "ids": [
+        631,
+        632,
+        633,
+        634
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack158",
+      "ids": [
+        635,
+        636,
+        637,
+        638
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack159",
+      "ids": [
+        639,
+        640,
+        641,
+        642
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack160",
+      "ids": [
+        643,
+        644,
+        645,
+        646
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack161",
+      "ids": [
+        647,
+        648,
+        649,
+        650
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack162",
+      "ids": [
+        651,
+        652,
+        653,
+        654
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack163",
+      "ids": [
+        655,
+        656,
+        657,
+        658
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack164",
+      "ids": [
+        659,
+        660,
+        661,
+        662
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack165",
+      "ids": [
+        663,
+        664,
+        665,
+        666
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack166",
+      "ids": [
+        667,
+        668,
+        669,
+        670
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack167",
+      "ids": [
+        671,
+        672,
+        673,
+        674
+      ],
+      "words": 33
+    },
+    {
+      "name": "AK3Cap13Pack168",
+      "ids": [
+        675,
+        676,
+        677,
+        678
+      ],
+      "words": 37
+    },
+    {
+      "name": "AK3Cap13Pack169",
+      "ids": [
+        679,
+        680,
+        681,
+        682
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack170",
+      "ids": [
+        683,
+        685,
+        686,
+        687
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack171",
+      "ids": [
+        688,
+        689,
+        690,
+        691
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack172",
+      "ids": [
+        692,
+        693,
+        694,
+        695
+      ],
+      "words": 47
+    },
+    {
+      "name": "AK3Cap13Pack173",
+      "ids": [
+        696,
+        697,
+        698,
+        699
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack174",
+      "ids": [
+        700,
+        701,
+        702,
+        703
+      ],
+      "words": 33
+    },
+    {
+      "name": "AK3Cap13Pack175",
+      "ids": [
+        704,
+        705,
+        706,
+        707
+      ],
+      "words": 35
+    },
+    {
+      "name": "AK3Cap13Pack176",
+      "ids": [
+        708,
+        709,
+        710,
+        711
+      ],
+      "words": 36
+    },
+    {
+      "name": "AK3Cap13Pack177",
+      "ids": [
+        712,
+        713,
+        714,
+        715
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack178",
+      "ids": [
+        716,
+        717,
+        718,
+        719
+      ],
+      "words": 65
+    },
+    {
+      "name": "AK3Cap13Pack179",
+      "ids": [
+        720,
+        721,
+        722,
+        723
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack180",
+      "ids": [
+        724,
+        725,
+        726,
+        727
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack181",
+      "ids": [
+        728,
+        729,
+        730,
+        731
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack182",
+      "ids": [
+        732,
+        733,
+        734,
+        735
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack183",
+      "ids": [
+        736,
+        737,
+        738,
+        739
+      ],
+      "words": 41
+    },
+    {
+      "name": "AK3Cap13Pack184",
+      "ids": [
+        740,
+        741,
+        742,
+        743
+      ],
+      "words": 34
+    },
+    {
+      "name": "AK3Cap13Pack185",
+      "ids": [
+        744,
+        745,
+        746,
+        747
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack186",
+      "ids": [
+        748,
+        749,
+        750,
+        751
+      ],
+      "words": 47
+    },
+    {
+      "name": "AK3Cap13Pack187",
+      "ids": [
+        752,
+        753,
+        754,
+        755
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack188",
+      "ids": [
+        756,
+        757,
+        758,
+        759
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack189",
+      "ids": [
+        760,
+        761,
+        762,
+        763
+      ],
+      "words": 37
+    },
+    {
+      "name": "AK3Cap13Pack190",
+      "ids": [
+        764,
+        765,
+        766,
+        767
+      ],
+      "words": 57
+    },
+    {
+      "name": "AK3Cap13Pack191",
+      "ids": [
+        768,
+        769,
+        770,
+        771
+      ],
+      "words": 43
+    },
+    {
+      "name": "AK3Cap13Pack192",
+      "ids": [
+        772,
+        773,
+        774,
+        775
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack193",
+      "ids": [
+        776,
+        777,
+        778,
+        779
+      ],
+      "words": 63
+    },
+    {
+      "name": "AK3Cap13Pack194",
+      "ids": [
+        780,
+        781,
+        782,
+        783
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack195",
+      "ids": [
+        784,
+        785,
+        786,
+        787
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack196",
+      "ids": [
+        788,
+        789,
+        790,
+        791
+      ],
+      "words": 59
+    },
+    {
+      "name": "AK3Cap13Pack197",
+      "ids": [
+        792,
+        793,
+        794,
+        795
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack198",
+      "ids": [
+        796,
+        797,
+        798,
+        799
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack199",
+      "ids": [
+        800,
+        801,
+        802,
+        803
+      ],
+      "words": 35
+    },
+    {
+      "name": "AK3Cap13Pack200",
+      "ids": [
+        804,
+        805,
+        806,
+        807
+      ],
+      "words": 38
+    },
+    {
+      "name": "AK3Cap13Pack201",
+      "ids": [
+        808,
+        809,
+        810,
+        811
+      ],
+      "words": 35
+    },
+    {
+      "name": "AK3Cap13Pack202",
+      "ids": [
+        812,
+        813,
+        814,
+        815
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack203",
+      "ids": [
+        816,
+        817,
+        818,
+        819
+      ],
+      "words": 39
+    },
+    {
+      "name": "AK3Cap13Pack204",
+      "ids": [
+        820,
+        821,
+        822,
+        823
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack205",
+      "ids": [
+        824,
+        825,
+        826,
+        827
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack206",
+      "ids": [
+        828,
+        829,
+        830,
+        831
+      ],
+      "words": 42
+    },
+    {
+      "name": "AK3Cap13Pack207",
+      "ids": [
+        832,
+        833,
+        834,
+        835
+      ],
+      "words": 33
+    },
+    {
+      "name": "AK3Cap13Pack208",
+      "ids": [
+        836,
+        837,
+        838,
+        839
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack209",
+      "ids": [
+        840,
+        841,
+        842,
+        843
+      ],
+      "words": 41
+    },
+    {
+      "name": "AK3Cap13Pack210",
+      "ids": [
+        844,
+        845,
+        846,
+        847
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack211",
+      "ids": [
+        848,
+        849,
+        850,
+        851
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack212",
+      "ids": [
+        852,
+        853,
+        854,
+        855
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack213",
+      "ids": [
+        856,
+        857,
+        858,
+        859
+      ],
+      "words": 56
+    },
+    {
+      "name": "AK3Cap13Pack214",
+      "ids": [
+        860,
+        861,
+        862,
+        863
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack215",
+      "ids": [
+        864,
+        865,
+        866,
+        867
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack216",
+      "ids": [
+        868,
+        869,
+        870,
+        871
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack217",
+      "ids": [
+        872,
+        873,
+        874,
+        875
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack218",
+      "ids": [
+        876,
+        877,
+        878,
+        879
+      ],
+      "words": 45
+    },
+    {
+      "name": "AK3Cap13Pack219",
+      "ids": [
+        880,
+        881,
+        882,
+        883
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack220",
+      "ids": [
+        884,
+        885,
+        886,
+        887
+      ],
+      "words": 52
+    },
+    {
+      "name": "AK3Cap13Pack221",
+      "ids": [
+        888,
+        889,
+        890,
+        891
+      ],
+      "words": 51
+    },
+    {
+      "name": "AK3Cap13Pack222",
+      "ids": [
+        892,
+        893,
+        894,
+        895
+      ],
+      "words": 47
+    },
+    {
+      "name": "AK3Cap13Pack223",
+      "ids": [
+        896,
+        897,
+        898,
+        899
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack224",
+      "ids": [
+        900,
+        901,
+        902,
+        903
+      ],
+      "words": 55
+    },
+    {
+      "name": "AK3Cap13Pack225",
+      "ids": [
+        904,
+        905,
+        906,
+        907
+      ],
+      "words": 44
+    },
+    {
+      "name": "AK3Cap13Pack226",
+      "ids": [
+        908,
+        909,
+        910,
+        911
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack227",
+      "ids": [
+        912,
+        913,
+        914,
+        915
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack228",
+      "ids": [
+        916,
+        917,
+        918,
+        919
+      ],
+      "words": 36
+    },
+    {
+      "name": "AK3Cap13Pack229",
+      "ids": [
+        920,
+        921,
+        922,
+        923
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack230",
+      "ids": [
+        924,
+        925,
+        926,
+        927
+      ],
+      "words": 50
+    },
+    {
+      "name": "AK3Cap13Pack231",
+      "ids": [
+        928,
+        929,
+        930,
+        931
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack232",
+      "ids": [
+        932,
+        933,
+        934,
+        935
+      ],
+      "words": 49
+    },
+    {
+      "name": "AK3Cap13Pack233",
+      "ids": [
+        936,
+        937,
+        938,
+        939
+      ],
+      "words": 48
+    },
+    {
+      "name": "AK3Cap13Pack234",
+      "ids": [
+        940,
+        941,
+        942,
+        943
+      ],
+      "words": 53
+    },
+    {
+      "name": "AK3Cap13Pack235",
+      "ids": [
+        944,
+        945,
+        946,
+        947
+      ],
+      "words": 40
+    },
+    {
+      "name": "AK3Cap13Pack236",
+      "ids": [
+        948,
+        949,
+        950,
+        951
+      ],
+      "words": 36
+    },
+    {
+      "name": "AK3Cap13Pack237",
+      "ids": [
+        952,
+        953,
+        954,
+        955
+      ],
+      "words": 39
+    },
+    {
+      "name": "AK3Cap13Pack238",
+      "ids": [
+        956,
+        957,
+        958,
+        959
+      ],
+      "words": 54
+    },
+    {
+      "name": "AK3Cap13Pack239",
+      "ids": [
+        960,
+        961,
+        962,
+        963
+      ],
+      "words": 65
+    },
+    {
+      "name": "AK3Cap13Pack240",
+      "ids": [
+        964,
+        965,
+        966,
+        967
+      ],
+      "words": 65
+    },
+    {
+      "name": "AK3Cap13Pack241",
+      "ids": [
+        968,
+        969,
+        970,
+        971
+      ],
+      "words": 58
+    }
+  ],
+  "groups": [
+    "AK3Cap13PackGroup00",
+    "AK3Cap13PackGroup01",
+    "AK3Cap13PackGroup02",
+    "AK3Cap13PackGroup03",
+    "AK3Cap13PackGroup04",
+    "AK3Cap13PackGroup05",
+    "AK3Cap13PackGroup06",
+    "AK3Cap13PackGroup07",
+    "AK3Cap13PackGroup08",
+    "AK3Cap13PackGroup09",
+    "AK3Cap13PackGroup10",
+    "AK3Cap13PackGroup11",
+    "AK3Cap13PackGroup12",
+    "AK3Cap13PackGroup13",
+    "AK3Cap13PackGroup14",
+    "AK3Cap13PackGroup15",
+    "AK3Cap13PackGroup16",
+    "AK3Cap13PackGroup17",
+    "AK3Cap13PackGroup18",
+    "AK3Cap13PackGroup19",
+    "AK3Cap13PackGroup20",
+    "AK3Cap13PackGroup21",
+    "AK3Cap13PackGroup22",
+    "AK3Cap13PackGroup23",
+    "AK3Cap13PackGroup24",
+    "AK3Cap13PackGroup25",
+    "AK3Cap13PackGroup26",
+    "AK3Cap13PackGroup27",
+    "AK3Cap13PackGroup28",
+    "AK3Cap13PackGroup29",
+    "AK3Cap13PackGroup30",
+    "AK3Cap13PackGroup31",
+    "AK3Cap13PackGroup32",
+    "AK3Cap13PackGroup33",
+    "AK3Cap13PackGroup34",
+    "AK3Cap13PackGroup35"
+  ],
+  "reuse": [
+    0,
+    1,
+    2,
+    684
+  ]
+}

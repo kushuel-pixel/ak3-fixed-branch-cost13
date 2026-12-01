@@ -1,0 +1,8 @@
+import AK3FactorBridgeCycleCheck
+namespace AK3.FactorBridge
+set_option maxRecDepth 40000
+set_option maxHeartbeats 0
+private theorem checked : checkCycleReceipt 164 [3099, 3100, 3102, 3103, 3104, 3105, 3132, 3118, 3119, 3120, 3133, 3099, 3100, 3102, 3103, 3104, 3105, 3132, 3135, 3151, 3152, 3153, 3154, 1259, 1260, 3155, 3156, 3157, 3158, 3159, 3160, 3099, 3100, 3102, 3103, 3104, 3105, 3132, 3134, 3161, 3162, 3163, 3071, 3164] 3161 3164 = true := by decide +kernel
+theorem cycleReceipt164 (rev : ReverseAll) : CheckedCycle 164 :=
+  checked_cycle rev 164 [3099, 3100, 3102, 3103, 3104, 3105, 3132, 3118, 3119, 3120, 3133, 3099, 3100, 3102, 3103, 3104, 3105, 3132, 3135, 3151, 3152, 3153, 3154, 1259, 1260, 3155, 3156, 3157, 3158, 3159, 3160, 3099, 3100, 3102, 3103, 3104, 3105, 3132, 3134, 3161, 3162, 3163, 3071, 3164] 3161 3164 checked
+end AK3.FactorBridge

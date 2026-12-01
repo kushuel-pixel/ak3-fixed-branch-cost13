@@ -1,0 +1,1 @@
+'AK3.Cost13.Batch.original_requires_cost13_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

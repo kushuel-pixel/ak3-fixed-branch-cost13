@@ -1,0 +1,11 @@
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+START AK3ThirdTwistBase
+'AK3.LabelReplay.Grounding.EndoLimit.four_descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3ThirdTwistBase
+START AK3PhiInjective
+'AK3.PhiSplit.phiZ_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3PhiInjective
+START AK3Cap13Connect
+'AK3.Cap13Connect.fixed_witness_requires_cost13' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AK3Cap13Connect
+PASS_COST13_CONNECTION_SUPPLEMENT

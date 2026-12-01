@@ -1,0 +1,143 @@
+import AK3Cost13Selected
+import AK3Cost13FifthPilot
+import AK3FactorThirdLinkPrefix
+
+namespace AK3.Cost13.Batch
+open AK3.FactorBridge AK3.FactorBridge.PSLSeven
+open AK3.FactorLower.Shortlist AK3.FactorWitness
+set_option maxRecDepth 50000
+set_option maxHeartbeats 0
+
+def suffix516 : List Int := [-1,-6,-1,-6,-1,-6]
+private def w516_0 : List Int := [1,6,6,-1,-1,-6,-1,-6,-1,-6,-1,-6]
+private theorem k516_0 : ClosedSkeleton12 w516_0 := by
+  right
+  intro r hr
+  have bound := r.isLt
+  have he : r.val = 4 ∨ r.val = 10 ∨ r.val = 16 ∨ r.val = 22 ∨ r.val = 28 := by omega
+  rcases he with h|h|h|h|h
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_0 4 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_0 10 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_0 16 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_0 22 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_0 28 (by decide +kernel))
+private def w516_1 : List Int := [-1,-1,6,6,-1,-6,-1,-6,-1,-6,-1,-6]
+private theorem k516_1 : ClosedSkeleton12 w516_1 := by
+  exact Or.inl ⟨by decide +kernel, by decide +kernel⟩
+private def w516_2 : List Int := [1,6,6,1,1,-6,-1,-6,-1,-6,-1,-6]
+private theorem k516_2 : ClosedSkeleton12 w516_2 := by
+  right
+  intro r hr
+  have bound := r.isLt
+  have he : r.val = 4 ∨ r.val = 10 ∨ r.val = 16 ∨ r.val = 22 ∨ r.val = 28 := by omega
+  rcases he with h|h|h|h|h
+  · rw [h]
+    exact Or.inl (rejects_sound w516_2 4 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_2 10 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_2 16 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_2 22 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_2 28 (by decide +kernel))
+private def w516_3 : List Int := [-1,-1,6,6,1,-6,-1,-6,-1,-6,-1,-6]
+private theorem k516_3 : ClosedSkeleton12 w516_3 := by
+  exact Or.inl ⟨by decide +kernel, by decide +kernel⟩
+private def w516_4 : List Int := [-6,-1,6,-1,-6,-6,-1,-6,-1,-6,-1,-6]
+private theorem k516_4 : ClosedSkeleton12 w516_4 := by
+  right
+  intro r hr
+  have bound := r.isLt
+  have he : r.val = 4 ∨ r.val = 10 ∨ r.val = 16 ∨ r.val = 22 ∨ r.val = 28 := by omega
+  rcases he with h|h|h|h|h
+  · rw [h]
+    exact Or.inl (rejects_sound w516_4 4 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_4 10 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_4 16 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_4 22 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_4 28 (by decide +kernel))
+private def w516_5 : List Int := [1,-6,-6,-6,-6,-6,-1,-6,-1,-6,-1,-6]
+private theorem k516_5 : ClosedSkeleton12 w516_5 := by
+  right
+  intro r hr
+  have bound := r.isLt
+  have he : r.val = 4 ∨ r.val = 10 ∨ r.val = 16 ∨ r.val = 22 ∨ r.val = 28 := by omega
+  rcases he with h|h|h|h|h
+  · rw [h]
+    exact Or.inl (rejects_sound w516_5 4 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_5 10 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_5 16 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_5 22 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_5 28 (by decide +kernel))
+private def w516_6 : List Int := [-1,-1,-1,-1,-1,6,-1,-6,-1,-6,-1,-6]
+private theorem k516_6 : ClosedSkeleton12 w516_6 := by
+  right
+  intro r hr
+  have bound := r.isLt
+  have he : r.val = 4 ∨ r.val = 10 ∨ r.val = 16 ∨ r.val = 22 ∨ r.val = 28 := by omega
+  rcases he with h|h|h|h|h
+  · rw [h]
+    exact Or.inl (rejects_sound w516_6 4 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_6 10 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_6 16 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_6 22 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_6 28 (by decide +kernel))
+private def w516_7 : List Int := [-6,1,1,6,-1,6,-1,-6,-1,-6,-1,-6]
+private theorem k516_7 : ClosedSkeleton12 w516_7 := by
+  exact Or.inl ⟨by decide +kernel, by decide +kernel⟩
+private def w516_8 : List Int := [1,-6,-1,-1,6,6,-1,-6,-1,-6,-1,-6]
+private theorem k516_8 : ClosedSkeleton12 w516_8 := by
+  right
+  intro r hr
+  have bound := r.isLt
+  have he : r.val = 4 ∨ r.val = 10 ∨ r.val = 16 ∨ r.val = 22 ∨ r.val = 28 := by omega
+  rcases he with h|h|h|h|h
+  · rw [h]
+    exact Or.inl (rejects_sound w516_8 4 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (fastLinkRejects_sound w516_8 10 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_8 16 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_8 22 (by decide +kernel))
+  · rw [h]
+    exact Or.inl (rejects_sound w516_8 28 (by decide +kernel))
+private def w516_9 : List Int := [1,-6,1,1,6,6,-1,-6,-1,-6,-1,-6]
+private theorem k516_9 : ClosedSkeleton12 w516_9 := by
+  exact Or.inl ⟨by decide +kernel, by decide +kernel⟩
+def bucket516 : List (List Int) := [w516_0,w516_1,w516_2,w516_3,w516_4,w516_5,w516_6,w516_7,w516_8,w516_9]
+private theorem cov516 : dfaShardWords suffix516 6 = bucket516 := by decide +kernel
+theorem close516 (v : List Int) (hv : v ∈ dfaShardWords suffix516 6) : ClosedSkeleton12 v := by
+  rw [cov516] at hv
+  simp only [bucket516,List.mem_cons,List.not_mem_nil,or_false] at hv
+  rcases hv with hv|hv|hv|hv|hv|hv|hv|hv|hv|hv
+  · exact hv.symm ▸ k516_0
+  · exact hv.symm ▸ k516_1
+  · exact hv.symm ▸ k516_2
+  · exact hv.symm ▸ k516_3
+  · exact hv.symm ▸ k516_4
+  · exact hv.symm ▸ k516_5
+  · exact hv.symm ▸ k516_6
+  · exact hv.symm ▸ k516_7
+  · exact hv.symm ▸ k516_8
+  · exact hv.symm ▸ k516_9
+#print axioms close516
+end AK3.Cost13.Batch
